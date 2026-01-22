@@ -1,0 +1,22 @@
+/*
+
+import express from 'express'
+import { createClient } from 'redis';
+
+const app = express()
+const PORT = 3000
+
+const client = createClient();
+client.on('error', err => console.log('Redis Client Error', err));
+await client.connect();
+
+await client.set('key', 'value');
+const value = await client.get('key');
+console.log(value); // >>> value
+
+app.listen(
+  PORT, () => {console.log(`Escuchando en el puerto ${PORT}`)}
+)
+
+*/
+// Código comentado para evitar ejecución accidental
